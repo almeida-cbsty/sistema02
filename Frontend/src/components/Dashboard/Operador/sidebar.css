@@ -1,0 +1,76 @@
+.sidebar {
+  background-color: rgba(244, 244, 244, 0.7);
+  transition: width 0.1s ease;
+  font-family: Arial, sans-serif;
+  backdrop-filter: blur(5px);
+}
+
+/* Largura reduzida do sidebar principal */
+.sidebar.expanded {
+  width: 180px; /* Reduzido de 250px para 180px */
+}
+
+.sidebar.collapsed {
+  width: 60px; /* Reduzido proporcionalmente */
+}
+
+/* Sidebar do Portal Acadêmico - também reduzido */
+.fixed.left-\[180px\].top-0.z-10.h-screen.w-56.bg-gray-50 {
+  background-color: rgba(249, 250, 251, 0.7);
+  backdrop-filter: blur(5px);
+  width: 14rem; /* 224px */
+  left: 11.25rem; /* 180px */
+}
+
+.sidebar-links .sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  font-family: Arial, sans-serif;
+  color: #134B70;
+}
+
+.sidebar-links .sidebar-item span {
+  margin-left: 8px;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(224, 224, 224, 0.5);
+  cursor: pointer;
+}
+
+.sidebar-links .sidebar-item a {
+  font-family: Arial, sans-serif;
+  color: #134B70;
+  text-decoration: none;
+  font-size: 0.9rem; /* Texto menor */
+}
+
+.sidebar-links .sidebar-item ul {
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-links .sidebar-item ul li a {
+  font-family: Arial, sans-serif;
+  color: #134B70;
+  text-decoration: none;
+}
+
+.sidebar-links .sidebar-item ul li a:hover {
+  color: #0a2a49;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ajuste da logo */
+.logo-image {
+  transition: all 0.3s ease;
+}

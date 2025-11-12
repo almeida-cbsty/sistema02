@@ -1,0 +1,112 @@
+/* ================================
+   PREFIXO ADMIN EVITA CONFLITOS
+================================ */
+
+/* Container principal */
+.admin-container {
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: calc(100vh - 120px);
+  background: transparent;
+}
+
+/* Layout interno */
+.admin-design {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Widget */
+.admin-widget {
+  width: 300px;
+  min-height: 120px;
+  background: linear-gradient(to top right, #155080 0%, #3484b7 100%);
+  border-radius: 0.5rem;
+  color: white;
+  transition: 0.3s;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.admin-widget:hover {
+  transform: scale(1.05);
+}
+
+/* Modal */
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999; /* GARANTE QUE SOBREPÕE TUDO */
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-modal-content {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  position: relative;
+}
+
+.admin-modal-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Inputs */
+.admin-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.admin-input:focus {
+  border-color: #1e40af;
+  outline: none;
+}
+
+/* Buttons */
+.admin-button-blue {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+}
+
+.admin-button-blue:hover {
+  background: #1e4ed8;
+}
+
+/* Documento box */
+.admin-document-box {
+  background: #f1f5f9;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Footer fixo */
+.admin-footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #ddd;
+  z-index: 999999;
+}

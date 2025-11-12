@@ -1,0 +1,80 @@
+/*HeaderOperador.css*/
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  height: 80px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 220px; /* Alinhado com o fim do Sidebar expandido */
+  right: 0;
+  transition: left 0.3s ease;
+}
+
+.sidebar.collapsed + .header {
+  left: 60px; /* Ajusta o header quando o sidebar estiver colapsado */
+}
+
+.notification-indicator {
+  position: relative;
+  left: 38%; /* Ajusta o espaço entre o GoBell e outros elementos */
+  transform: translateY(3px);
+}
+
+.notification-message {
+  position: absolute;
+  top: 100%;
+  right: -400%;
+  width: 350px; /* Aumenta a largura para exibir a mensagem em uma linha */
+  background: #ffffff;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  white-space: nowrap; /* Garante que o texto não quebre para a próxima linha */
+}
+
+.user-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  left: 40%; /* Ajusta a posição do menu em relação ao GoBell */
+}
+
+.user-menu .name {
+  margin-left: 0.5rem; /* Espaço entre o ícone do usuário e o nome */
+}
+
+.user-menu ul {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  right: 300%;
+  top: 100%;
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  transform: translateY(35px);
+}
+
+.user-menu li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.user-menu li:hover {
+  background-color: #f5f5f5;
+}
+
+@media (min-width: 768px) {
+  .user-menu ul {
+    top: 110%;
+  }
+}
+.dashboard-title {
+  margin-left: 30px; /* Move o "Dashboard" para a direita */
+}

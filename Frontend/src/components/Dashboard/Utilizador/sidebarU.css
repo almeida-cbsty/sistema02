@@ -1,0 +1,59 @@
+.sidebar {
+  background-color: rgba(244, 244, 244, 0.7); /* Adiciona transparência */
+  transition: width 0.1s ease;
+  font-family: Arial, sans-serif;
+  backdrop-filter: blur(5px); /* Adiciona efeito de desfoque no fundo */
+}
+
+/* Sidebar do Portal Acadêmico - também mais transparente */
+.fixed.left-\[250px\].top-0.z-10.h-screen.w-64.bg-gray-50 {
+  background-color: rgba(249, 250, 251, 0.7); /* Transparente */
+  backdrop-filter: blur(5px); /* Efeito de desfoque */
+}
+
+.sidebar-links .sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  color: #134B70;
+}
+
+.sidebar-links .sidebar-item span {
+  margin-left: 10px;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(224, 224, 224, 0.5); /* Mais transparente no hover */
+  cursor: pointer;
+}
+
+.sidebar-links .sidebar-item a {
+  font-family: Arial, sans-serif;
+  color: #134B70;
+  text-decoration: none;
+}
+
+.sidebar-links .sidebar-item ul {
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-links .sidebar-item ul li a {
+  font-family: Arial, sans-serif;
+  color: #134B70;
+  text-decoration: none;
+}
+
+.sidebar-links .sidebar-item ul li a:hover {
+  color: #0a2a49;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,17 @@
+// ImpressaoDropdown.jsx
+import { Link } from 'react-router-dom';
+
+export default function ImpressaoDropdown() {
+  return (
+    <ul className="absolute left-full top-0 bg-white border rounded shadow-lg w-48 mt-2 space-y-2">
+      <li className="hover:bg-gray-100">
+        <Link
+          to="/operador/impressao/lista"
+          className="block px-4 py-2 text-gray-700"
+        >
+          Lista Impressões
+        </Link>
+      </li>
+    </ul>
+  );
+}

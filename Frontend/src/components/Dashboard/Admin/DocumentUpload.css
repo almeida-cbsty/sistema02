@@ -1,0 +1,91 @@
+.document {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  margin: 40px auto;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.document h4 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.document input, .document select {
+  width: calc(100% - 20px);
+  height: 45px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  background-color: #f9fafb;
+  outline: none;
+  transition: 0.3s;
+}
+
+.document input:focus, .document select:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+}
+
+.file-input {
+  border: 1px dashed #2563eb;
+  background-color: #eef2ff;
+  text-align: center;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.btn-doc {
+  padding: 12px;
+  margin-top: 20px;
+  width: 100%;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-doc:hover {
+  background: #1e40af;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.btn-confirm {
+  padding: 10px 20px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-confirm:hover {
+  background: #15803d;
+}

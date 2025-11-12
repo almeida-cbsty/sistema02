@@ -1,0 +1,6 @@
+npm install react-router-dom
+npm install react-bootstrap bootstrap
+npm i axios
+npm i -D tailwindcss postcss autoprefixer
+
+npm install react-datepicker

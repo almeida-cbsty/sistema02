@@ -1,0 +1,10 @@
+# Normalize end-of-line characters
+* text=auto
+
+# Define files that should be normalized to LF
+*.java text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf

@@ -1,0 +1,101 @@
+.sidebar {
+  transition: all 0.3s ease;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #f4f4f4;
+}
+
+.sidebar.expanded {
+  width: 280px; /* Aumentei a largura */
+}
+
+.sidebar.collapsed {
+  width: 80px;
+}
+
+.logo-image {
+  transition: all 0.3s ease;
+}
+
+.sidebar-links li {
+  transition: all 0.2s ease;
+}
+
+.sidebar-links li:hover {
+  transform: translateX(2px);
+}
+
+.sidebar-links svg {
+  min-width: 1.25em;
+}
+
+.sidebar-links {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .sidebar.expanded {
+    width: 100%;
+    z-index: 40;
+  }
+  
+  .sidebar.collapsed {
+    width: 0;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .sidebar.collapsed .logo,
+  .sidebar.collapsed .sidebar-links {
+    display: none;
+  }
+}
+
+/* Scrollbar personalizado */
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.modal-content {
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

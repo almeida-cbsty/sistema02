@@ -1,0 +1,11 @@
+.dashboard-container {
+  width: 100%; /* Ajusta a largura do container do dashboard */
+  max-width: 1200px; /* Define uma largura máxima para o container */
+  margin: 0 auto; /* Centraliza o container horizontalmente */
+  padding: 1rem; /* Adiciona um pouco de espaçamento interno */
+}
+
+.card-dashboard {
+  margin: 0; /* Remove a margem do card-dashboard */
+  /* Adicione outros estilos conforme necessário */
+}
